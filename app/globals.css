@@ -1,58 +1,40 @@
-/* @import "tailwindcss";
-
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
-} */
-
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/* Design tokens (Tailwind v4 – replaces tailwind.config.js) */
+@theme {
+  --color-brand: #a855f7;
+  --color-brand-dark: #7e3fc4;
+  --color-brand-light: #f5ebff;
+  --color-aws: #ff9900;
+  --color-ink: #161d26;
+  --color-surface: #f8f9fb;
+  --container-page: 72rem; /* gives you max-w-page */
 }
 
+/* Fonts come from next/font in layout.tsx */
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-
-  /* AWSSBG brand tokens (مستخرجة من التصميم - عدّلها حسب الحاجة) */
-  --color-navy-900: #121d26;
-  --color-navy-800: #1b2335;
-  --color-brand-purple: #a855f7;
-  --color-aws-orange: #ff9900;
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, monospace;
 }
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+
+/* Custom background patterns */
+@utility bg-dots {
+  background-image: radial-gradient(#d9c2f5 1.2px, transparent 1.2px);
+  background-size: 22px 22px;
+}
+@utility bg-grid {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+@utility bg-grid-light {
+  background-image:
+    linear-gradient(rgba(22, 29, 38, 0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(22, 29, 38, 0.07) 1px, transparent 1px);
+  background-size: 24px 24px;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  @apply bg-white font-sans text-ink antialiased;
 }
