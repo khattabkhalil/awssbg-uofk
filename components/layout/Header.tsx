@@ -3,12 +3,13 @@
 import Logo from "./Logo";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import LangSwitch from "./LangSwitch";
 
 const links = [
   { label: "Home", href: "/" },
-  { label: "Events", href: "/events" },
   { label: "Team", href: "/team" },
+  { label: "Events", href: "/events" },
+  { label: "About", href: "/about" },
+  { label: "Articles", href: "/articles" },
 ];
 
 export default function Header() {
@@ -50,7 +51,6 @@ export default function Header() {
             );
           })}
         </nav>
-        <LangSwitch />
       </div>
     </header>
   );
