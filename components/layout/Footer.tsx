@@ -1,5 +1,4 @@
 import Link from "next/link";
-import LangSwitch from "./LangSwitch";
 import Logo from "./Logo";
 
 const columns = [
@@ -42,6 +41,9 @@ export default function Footer() {
               exploring cloud computing, software engineering, and real-world
               building.
             </p>
+
+            {/* TODO: Add Real social media links */}
+
             <div className="mt-4 flex gap-4 text-sm">
               <a href="#">GitHub</a>
               <a href="#">LinkedIn</a>
@@ -70,11 +72,10 @@ export default function Footer() {
             ))}
           </div>
         </div>
-        <div className="border-t flex justify-between mt-15 pt-8">
-          <p className="border-slate-700 text-xs">
+        <div className="mt-15 flex justify-center items-center h-screenmt-10 flex items-center">
+          <p className="text-xs">
             © {new Date().getFullYear()} AWSSBG · University of Khartoum
           </p>
-          <LangSwitch />
         </div>
       </div>
     </footer>
