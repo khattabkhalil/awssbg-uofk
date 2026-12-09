@@ -51,3 +51,6 @@ next-env.d.ts
 
 # some scripts that i use
 *.sh
+
+# template files
+/AWSTemplates
