@@ -54,3 +54,6 @@ next-env.d.ts
 
 # template files
 /AWSTemplates
+
+# i have backups folders
+.backup*
