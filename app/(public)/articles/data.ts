@@ -9,4 +9,5 @@ export const featuredArticle: ArticlesItem = {
     date: { month: "Oct", day: "12" },
     description: "This is a simple meta data to summarize the bocy",
     category: 'category',
+    meta: {date: "19 OCT", audience: "Tech, Public, Students"},
 };

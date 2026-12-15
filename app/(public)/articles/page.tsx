@@ -6,21 +6,23 @@ export default async function Articles() {
     <div>
       <section
         id="articles-list"
-        className="relative py-16"
+        className="relative py-16 sm:py-20 lg:py-24"
       >
         <div className="mx-auto max-w-6xl px-6">
           <div className="flex flex-wrap items-end justify-between gap-4">
             <div className="max-w-xl">
-              <h2 className="mt-3 text-[clamp(28px,3.6vw,42px)] font-extrabold leading-tight tracking-tight text-slate-900">
-                Articles
+              <h2
+                id="upcoming-heading"
+                className="mt-3 text-[clamp(28px,3.6vw,42px)] font-extrabold leading-tight tracking-tight text-slate-900"
+              >  Articles
               </h2>
-              <p className="mt-4 text-slate-600">
+              <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#AD5CFF]">
                 Read and explore our articles
               </p>
             </div>
 
-            <div className="mt-10">
-              <FeaturedArticle article={featuredArticle}/>
+            <div className="mt-10" style={{width: '100%'}}>
+              <FeaturedArticle article={featuredArticle} />
             </div>
           </div>
         </div>
