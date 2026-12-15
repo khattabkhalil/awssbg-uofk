@@ -1,5 +1,5 @@
 import { featuredArticle } from "./data";
-import FeaturedArticle from "@/components/articles/FeaturedArticle";
+import FeaturedArticle from "@/app/(public)/articles/components/FeaturedArticle";
 
 export default async function Articles() {
   return (

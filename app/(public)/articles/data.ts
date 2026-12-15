@@ -1,4 +1,4 @@
-import type { ArticlesItem } from '@/components/articles/types';
+import type { ArticlesItem } from '@/app/(public)/articles/components/types';
 
 export const featuredArticle: ArticlesItem = {
     id: "1234",
