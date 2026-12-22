@@ -52,6 +52,18 @@ function HeroDiagram() {
       icon: "/icons/aws/lambda.svg",
     },
   ];
+
+  const connectors = [
+    { d: "M160 98V135", delay: "0ms" },
+    { d: "M38 135H282", delay: "140ms" },
+
+    { d: "M38 135V160", delay: "300ms" },
+    { d: "M160 135V160", delay: "360ms" },
+    { d: "M282 135V160", delay: "420ms" },
+
+    { d: "M38 215V250H282V215", delay: "580ms" },
+    { d: "M160 215V290", delay: "760ms" },
+  ];
   return (
     <svg
       viewBox="0 0 400 380"
@@ -70,12 +82,28 @@ function HeroDiagram() {
         <rect x="234" y="64" width="16" height="16" rx="3" fill="#ff9900" />
       </g>
 
-      <g stroke="#d3b4f5" strokeWidth="4" fill="none">
-        <path d="M160 98V135" />
-        <path d="M38 135H282" />
-        <path d="M38 135V160M160 135V160M282 135V160" />
-        <path d="M38 215V250H282V215" />
-        <path d="M160 215V290" />
+      <g fill="none" strokeLinecap="round" strokeLinejoin="round">
+        {connectors.map((c) => (
+          <g key={c.d}>
+            <path d={c.d} stroke="#ede9fe" strokeWidth="4" />
+            <path
+              d={c.d}
+              pathLength={1}
+              stroke="#c084fc"
+              strokeWidth="4"
+              className="connector-path"
+              style={{ animationDelay: c.delay }}
+            />
+            <path
+              d={c.d}
+              pathLength={1}
+              stroke="#ff9900"
+              strokeWidth="3"
+              className="connector-pulse"
+              style={{ animationDelay: `calc(${c.delay} + 900ms)` }}
+            />
+          </g>
+        ))}
       </g>
 
       <g
