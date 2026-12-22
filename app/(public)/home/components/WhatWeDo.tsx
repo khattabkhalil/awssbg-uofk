@@ -45,8 +45,8 @@ const cards: Card[] = [
   {
     title: "Connect",
     text: "Meet students, developers, mentors, and technology enthusiasts through events and collaborative activities.",
-    cta: "See Events",
-    href: "/events",
+    cta: "Meet Our Team",
+    href: "/team",
     ctaClass: "text-ink",
     icon: (
       <Image
@@ -67,8 +67,9 @@ export default function WhatWeDo() {
           <p className="text-base font-bold uppercase tracking-[0.2em] text-slate-600">
             What we do
           </p>
-          <h2 className="mt-3 text-5xl font-extrabold tracking-tight">
-            Learn. Build. Connect.
+          <h2 className="tracking-tightmt-3 text-5xl font-extrabold tracking-tight">
+            Learn. Build. 
+            <span className="text-brand"> Connect.</span>
           </h2>
           <p className="mt-6 text-lg leading-8 text-slate-600">
             Everything we do is centered around helping students turn technical
@@ -80,7 +81,7 @@ export default function WhatWeDo() {
           {cards.map((c) => (
             <article
               key={c.title}
-              className="flex flex-col rounded-3xl border border-slate-200 p-7"
+              className="flex flex-col rounded-3xl border border-purple-100 bg-purple-200 p-7"
             >
               {/* bg-brand-light */}
               <span className="grid h-[50px] w-[50px] place-items-center rounded-xl">
