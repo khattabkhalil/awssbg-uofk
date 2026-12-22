@@ -11,7 +11,7 @@ export default function Hero() {
           <h1 className="text-6xl font-extrabold leading-[1.05] tracking-tight sm:text-7xl">
             Build. Learn.
             <br />
-            <span className="text-brand">Cloud.</span>
+            <span className="text-brand">Innovate.</span>
           </h1>
           <p className="mt-8 max-w-xl text-lg leading-8 text-slate-600">
             AWSSBG is a student-led technology community at the University of
