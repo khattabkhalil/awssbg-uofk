@@ -29,8 +29,15 @@ export default function UpcomingEvents() {
         <p className="text-base font-bold uppercase tracking-[0.2em] text-slate-600">
           What&apos;s happening
         </p>
-        <h2 className="mt-3 text-5xl font-extrabold tracking-tight">
-          Upcoming events
+        <h2 className="mt-3 flex items-center gap-3 text-5xl font-extrabold tracking-tight">
+          <Image
+            src="/logo_1.png"
+            alt=""
+            width={48}
+            height={48}
+            className="h-12 w-auto shrink-0"
+          />
+          <span>Upcoming events</span>
         </h2>
 
         <article className="mt-14 grid overflow-hidden rounded-3xl border border-purple-100 bg-purple-200 shadow-xl shadow-slate-200/70 md:grid-cols-2">

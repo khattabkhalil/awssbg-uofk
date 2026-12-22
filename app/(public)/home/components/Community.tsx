@@ -16,8 +16,15 @@ export default function Community() {
           <p className="text-xs font-bold uppercase tracking-[0.2em] text-brand">
             Community
           </p>
-          <h2 className="mt-3 text-5xl font-extrabold tracking-tight">
-            More Than a Community
+          <h2 className="mt-3 flex items-center gap-3 text-4xl font-extrabold tracking-tight">
+            <Image
+              src="/logo_2.png"
+              alt=""
+              width={48}
+              height={48}
+              className="h-12 w-auto shrink-0"
+            />
+            <span>More Than a Community</span>
           </h2>
           <p className="mt-6 max-w-lg text-lg leading-8 text-slate-600">
             Learn alongside students who are exploring the same technologies,
