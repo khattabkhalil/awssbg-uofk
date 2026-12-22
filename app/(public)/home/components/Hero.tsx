@@ -39,14 +39,23 @@ export default function Hero() {
 
 function HeroDiagram() {
   const services = [
-    { x: -16, label: "S3", cx: 38 },
-    { x: 106, label: "EC2", cx: 160 },
-    { x: 228, label: "λ", cx: 282 },
+    {
+      x: -16, cx: 38, label: "S3",
+      icon: "/icons/aws/s3.svg",
+    },
+    {
+      x: 106, cx: 160, label: "EC2",
+      icon: "/icons/aws/ec2.svg",
+    },
+    {
+      x: 228, cx: 282, label: "λ",
+      icon: "/icons/aws/lambda.svg",
+    },
   ];
   return (
     <svg
       viewBox="0 0 400 380"
-      className="w-full"
+      className="w-full overflow-visible"
       role="img"
       aria-label="Cloud architecture diagram"
     >
@@ -79,14 +88,17 @@ function HeroDiagram() {
               y="160"
               width="108"
               height="55"
-              fill="#fff"
-              stroke="#e5e7eb"
+              fill="#ED7100"
+              stroke="#fff"
               strokeWidth="2"
             />
-            <rect x={s.x} y="160" width="108" height="4" fill="#a855f7" />
-            <text x={s.cx} y="196">
-              {s.label}
-            </text>
+            <image
+              href={s.icon}
+              x={s.cx - 18}
+              y={172}
+              width="36"
+              height="36"
+            />
           </g>
         ))}
         <rect x="75" y="290" width="170" height="58" fill="#161d26" />
