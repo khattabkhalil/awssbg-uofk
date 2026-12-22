@@ -26,7 +26,7 @@ export default function Community() {
           <ol className="mt-10 max-w-xl divide-y divide-slate-200 text-lg">
             {points.map((p, i) => (
               <li key={p} className="flex items-center gap-5 py-4">
-                <span className="font-mono text-sm font-bold text-brand">
+                <span className="font-mono text-sm font-bold text-aws">
                   {String(i + 1).padStart(2, "0")}
                 </span>
                 {p}
