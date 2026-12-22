@@ -59,12 +59,16 @@ function HeroDiagram() {
       role="img"
       aria-label="Cloud architecture diagram"
     >
-      <rect x="80" y="20" width="85" height="30" fill="#161d26" />
-      <rect x="170" y="0" width="95" height="60" fill="#161d26" />
-      <rect x="48" y="50" width="225" height="48" fill="#161d26" />
-      <rect x="70" y="62" width="48" height="20" fill="#9b4fe0" />
-      <rect x="190" y="30" width="55" height="20" fill="#7a3bb5" />
-      <rect x="250" y="66" width="18" height="18" fill="#ff9900" />
+      <g>
+        <path
+          d="M95 98h140c24 0 43-18 43-40 0-20-15-37-35-39C236 4 218-6 196-6c-20 0-37 10-46 26-5-2-11-3-17-3-22 0-40 16-43 37C71 57 57 71 57 88c0 6 1 10 38 10z"
+          fill="#161d26"
+        />
+        <rect x="128" y="32" width="16" height="16" rx="3" fill="#ff9900" />
+        <rect x="108" y="62" width="44" height="16" rx="3" fill="#9b4fe0" />
+        <rect x="172" y="32" width="52" height="16" rx="3" fill="#7a3bb5" />
+        <rect x="234" y="64" width="16" height="16" rx="3" fill="#ff9900" />
+      </g>
 
       <g stroke="#d3b4f5" strokeWidth="4" fill="none">
         <path d="M160 98V135" />
