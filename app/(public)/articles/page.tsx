@@ -1,5 +1,6 @@
-import { featuredArticle } from "./data";
+import { featuredArticle, restArticles } from "./data";
 import FeaturedArticle from "@/app/(public)/articles/components/FeaturedArticle";
+import ArticleCard from "./components/Article";
 
 export default async function Articles() {
   return (
@@ -21,8 +22,15 @@ export default async function Articles() {
               </p>
             </div>
 
-            <div className="mt-10" style={{width: '100%'}}>
+            <div className="mt-10" style={{ width: '100%' }}>
               <FeaturedArticle article={featuredArticle} />
+            </div>
+
+
+            <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+              {restArticles.map((article) => (
+                <ArticleCard key={article.id} art={article} />
+              ))}
             </div>
           </div>
         </div>

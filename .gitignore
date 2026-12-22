@@ -57,3 +57,6 @@ next-env.d.ts
 
 # i have backups folders
 .backup*
+
+# changes plans
+changes.md

@@ -1,6 +1,7 @@
 import { ArticlesItem } from '@/app/(public)/articles/components/types';
+import ArticleStatusBadge from "./ArticleStatusBadge";
 import Link from "next/link";
-import { CalendarIcon, ClockIcon, PinIcon, ShieldIcon } from "./icons";
+import { CalendarIcon, ShieldIcon } from "./icons";
 
 
 export default function FeaturedArticle({ article }: { article: ArticlesItem }) {
@@ -12,7 +13,7 @@ export default function FeaturedArticle({ article }: { article: ArticlesItem }) 
                     style={{
                         backgroundImage:
                             "linear-gradient(rgba(255,255,255,0.055) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.055) 1px, transparent 1px)",
-                        backgroundSize: "24px 24px",
+                        backgroundSize: "24px 24px"
                     }}
                 />
 
@@ -36,14 +37,16 @@ export default function FeaturedArticle({ article }: { article: ArticlesItem }) 
                 </svg>
             </div>
 
-            <div className="flex flex-col justify-center p-6 sm:p-8 lg:p-10">
+            <div className="flex flex-col justify-center p-6 sm:p-8 lg:p-10" style={{ minHeight: "450px", display: 'flex' }}>
+                <ArticleStatusBadge status={article.status} />
+
 
                 <h3 className="mt-2 text-2xl font-extrabold leading-tight tracking-tight text-slate-900 sm:text-3xl">
                     {article.title}
                 </h3>
                 <p className="mt-4 max-w-[52ch] text-slate-600">{article.description}</p>
 
-                <ul className="mt-6 grid gap-3">
+                <ul className="mt-6 grid gap-3" style={{ marginTop: 'auto' }}>
                     <li className="flex items-start gap-3 text-[15px] text-slate-600">
                         <CalendarIcon className="mt-0.5" />
                         <span> {article.meta.date} </span>
@@ -60,7 +63,7 @@ export default function FeaturedArticle({ article }: { article: ArticlesItem }) 
                     href={`/articles/${article.slug}`}
                     className="mt-8 inline-flex w-full items-center justify-center gap-2 rounded-lg bg-[#FF9900] px-5 py-3 text-sm font-semibold text-[#161D26] transition hover:-translate-y-0.5 hover:shadow-lg sm:w-auto sm:self-start"
                 >
-                    Register Now
+                    Read Article
                 </Link>
             </div>
         </article>
