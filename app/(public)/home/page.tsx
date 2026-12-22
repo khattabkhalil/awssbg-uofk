@@ -1,5 +1,4 @@
 import Hero from "./components/Hero";
-import JoinCta from "./components/JoinCta";
 import Stats from "./components/Stats";
 import UpcomingEvents from "./components/UpcomingEvents";
 import WhatWeDo from "./components/WhatWeDo";
@@ -13,7 +12,6 @@ export default function HomePage() {
       <WhatWeDo />
       <UpcomingEvents />
       <Community />
-      <JoinCta />
     </div>
   );
 }
