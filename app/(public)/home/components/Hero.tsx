@@ -105,11 +105,32 @@ function HeroDiagram() {
             />
           </g>
         ))}
-        <rect x="75" y="290" width="170" height="58" fill="#161d26" />
-        <rect x="75" y="290" width="170" height="5" fill="#ff9900" />
-        <text x="160" y="327" fill="#fff">
-          UofK
-        </text>
+        <g role="group" aria-label="University of Khartoum hub">
+          <rect
+            x="65"
+            y="290"
+            width="190"
+            height="62"
+            rx="6"
+            fill="#161d26"
+            stroke="#c084fc"
+            strokeWidth="1.5"
+          />
+          <rect x="65" y="290" width="190" height="5" rx="2" fill="#ff9900" />
+          <text x="160" y="322" fill="#fff" fontSize="20">
+            UofK
+          </text>
+          <text
+            x="160"
+            y="341"
+            fill="#d8b4fe"
+            fontSize="10"
+            fontWeight="500"
+            letterSpacing="0.08em"
+          >
+            BUILDER HUB
+          </text>
+        </g>
       </g>
     </svg>
   );
