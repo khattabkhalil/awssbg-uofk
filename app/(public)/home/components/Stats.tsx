@@ -17,7 +17,7 @@ export default function Stats() {
           {stats.map((s) => (
             <div
               key={s.label}
-              className="rounded-3xl border border-purple-200 bg-purple-100 px-6 py-8 text-center"
+              className="rounded-3xl border border-purple-100 bg-purple-200 px-6 py-8 text-center"
             >
               <div className="mb-3 flex justify-center gap-1">
                 <i className="h-1.5 w-1.5 bg-purple-300" />
