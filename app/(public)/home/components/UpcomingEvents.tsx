@@ -33,12 +33,11 @@ export default function UpcomingEvents() {
           Upcoming events
         </h2>
 
-        <article className="mt-14 grid overflow-hidden rounded-3xl border border-brand/60 bg-white shadow-xl shadow-slate-200/70 md:grid-cols-2">
-          <div className="bg-grid relative min-h-[300px] bg-linear-to-br from-ink via-[#231c3a] to-[#3a2160]">
-            <span className="absolute left-4 top-4 inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3 py-1.5 font-mono text-xs font-bold uppercase tracking-wider text-white">
-              <span className="h-2 w-2 rounded-full bg-aws" /> Upcoming Event
-            </span>
-            {/* <svg
+        <article className="mt-14 grid overflow-hidden rounded-3xl border border-brand/60 bg-purple-100 shadow-xl shadow-slate-200/70 md:grid-cols-2">    <div className="bg-grid relative min-h-[300px] bg-linear-to-br from-ink via-[#231c3a] to-[#3a2160]">
+          <span className="absolute left-4 top-4 inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3 py-1.5 font-mono text-xs font-bold uppercase tracking-wider text-white">
+            <span className="h-2 w-2 rounded-full bg-aws" /> Upcoming Event
+          </span>
+          {/* <svg
               viewBox="0 0 160 92"
               className="absolute left-1/2 top-1/2 w-40 -translate-x-1/2 -translate-y-1/2"
               aria-hidden
@@ -49,13 +48,13 @@ export default function UpcomingEvents() {
               <rect x="85" y="20" width="12" height="28" fill="#fff" />
               <rect x="105" y="52" width="26" height="26" fill="#ff9900" />
             </svg> */}
-            <Image
-              src="/Events Announcement.png"
-              alt="Community 1"
-              width={500}
-              height={300}
-            />
-          </div>
+          <Image
+            src="/Events Announcement.png"
+            alt="Community 1"
+            width={500}
+            height={300}
+          />
+        </div>
 
           <div className="flex flex-col justify-center p-8 md:p-12">
             <p className="text-sm font-bold uppercase tracking-[0.2em] text-slate-600">

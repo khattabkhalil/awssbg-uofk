@@ -80,7 +80,7 @@ export default function WhatWeDo() {
           {cards.map((c) => (
             <article
               key={c.title}
-              className="flex flex-col rounded-3xl border border-slate-200 p-7"
+              className="flex flex-col rounded-3xl border border-purple-200 bg-purple-100 p-7"
             >
               {/* bg-brand-light */}
               <span className="grid h-[50px] w-[50px] place-items-center rounded-xl">
