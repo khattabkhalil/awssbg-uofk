@@ -1,11 +1,11 @@
 import Link from "next/link";
 import type { EventItem } from "./types";
 import EventStatusBadge from "./EventStatusBadge";
-import { CalendarIcon, ClockIcon, PinIcon, ShieldIcon } from "../../app/(public)/articles/components/icons";
+import { CalendarIcon, ClockIcon, PinIcon, ShieldIcon } from "../../articles/components/icons";
 
 export default function FeaturedEvent({ event }: { event: EventItem }) {
   return (
-    <article className="grid overflow-hidden rounded-2xl border border-slate-200 bg-white transition hover:border-[#AD5CFF] hover:shadow-[0_18px_44px_rgba(22,29,38,0.09)] md:grid-cols-[1.05fr_1fr]">
+    <article className="grid overflow-hidden rounded-2xl border border-purple-100 bg-purple-50 transition hover:border-[#AD5CFF] hover:shadow-[0_18px_44px_rgba(22,29,38,0.09)] md:grid-cols-[1.05fr_1fr]">
       <div className="relative grid min-h-[300px] place-items-center overflow-hidden bg-[linear-gradient(150deg,#161D26_0%,#2A1B44_60%,#3D2160_100%)] p-8">
         <div
           className="absolute inset-0"

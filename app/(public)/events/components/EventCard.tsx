@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { CoverIcon, CoverVariant, EventItem } from "./types";
 import EventStatusBadge from "./EventStatusBadge";
-import { ClockIcon, PinIcon } from "../../app/(public)/articles/components/icons";
+import { ClockIcon, PinIcon, ArrowRightIcon } from "../../articles/components/icons";
 
 const COVER_GRADIENTS: Record<CoverVariant, string> = {
   navy: "linear-gradient(140deg,#161D26 0%,#243244 100%)",
@@ -77,7 +77,7 @@ export default function EventCard({ event }: { event: EventItem }) {
   const gradient = COVER_GRADIENTS[event.coverVariant ?? "navy"];
 
   return (
-    <article className="group flex flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white transition duration-200 hover:-translate-y-1 hover:border-[#AD5CFF] hover:shadow-[0_14px_34px_rgba(22,29,38,0.09)]">
+    <article className="group flex flex-col overflow-hidden rounded-2xl border border-purple-100 bg-purple-50 transition duration-200 hover:-translate-y-1 hover:border-[#AD5CFF] hover:shadow-[0_14px_34px_rgba(22,29,38,0.09)]">
       <div
         className="relative aspect-video overflow-hidden"
         style={{ background: gradient }}
@@ -138,12 +138,7 @@ export default function EventCard({ event }: { event: EventItem }) {
             className="inline-flex items-center gap-1.5 text-sm font-semibold text-slate-900 transition group-hover:text-[#AD5CFF]"
           >
             View Event
-            <span
-              aria-hidden="true"
-              className="transition-transform group-hover:translate-x-1"
-            >
-              →
-            </span> { /* TODO: convert this arrow to an icon(svg)*/}
+            <ArrowRightIcon className="h-4 w-4 shrink-0 transition-transform group-hover:translate-x-1" />
           </Link>
         </div>
       </div>

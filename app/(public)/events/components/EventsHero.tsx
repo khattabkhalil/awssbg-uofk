@@ -1,9 +1,12 @@
+import HeroPattern from "@/components/layout/heroPattern";
+
 export default function EventsHero() {
   return (
     <section
       aria-labelledby="events-hero-heading"
-      className="relative overflow-hidden bg-white py-16 sm:py-20 lg:py-24"
+      className="relative flex min-h-[calc(100svh-var(--header-h,4rem))] items-center overflow-hidden bg-linear-to-br from-orange-50/60 via-white to-purple-50/70"
     >
+      <HeroPattern opacity={"0.07"} />
       <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_80%_30%,rgba(173,92,255,0.10),transparent_38%),radial-gradient(circle_at_12%_88%,rgba(255,153,0,0.05),transparent_34%)]"

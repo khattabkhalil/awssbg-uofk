@@ -1,6 +1,6 @@
 // later, we'll need a way to handle the backend calles, this way make it easy to handle it :)
 
-import type { EventItem } from "@/components/events/types";
+import type { EventItem } from "@/app/(public)/events/components/types";
 
 export const featuredEvent: EventItem = {
   id: "aws-cloud-foundations",
