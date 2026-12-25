@@ -1,6 +1,6 @@
-import TeamHero from "@/components/team/TeamHero";
-import TeamCard from "@/components/team/TeamCard";
-import TeamJoinCta from "@/components/team/TeamJoinCta";
+import TeamHero from "@/app/(public)/team/components/TeamHero";
+import TeamCard from "@/app/(public)/team/components/TeamCard";
+import TeamJoinCta from "@/app/(public)/team/components/TeamJoinCta";
 import { leadership, technicalTeam, communityTeam } from "./data";
 
 // TODO: convert the team section into its own widget, this is will be better(now i am just testing the UI)
@@ -103,7 +103,6 @@ export default function TeamPage() {
         </div>
       </section>
 
-      <TeamJoinCta />
     </div>
   );
 }

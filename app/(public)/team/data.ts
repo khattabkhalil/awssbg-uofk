@@ -1,6 +1,6 @@
 // another helper for backend calls
 
-import type { TeamMember } from "@/components/team/types";
+import type { TeamMember } from "@/app/(public)/team/components/types";
 
 export const leadership: TeamMember[] = [
   {
