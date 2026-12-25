@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { EventItem } from "./types";
 import EventStatusBadge from "./EventStatusBadge";
-import { CalendarIcon, ClockIcon, PinIcon, ShieldIcon } from "./icons";
+import { CalendarIcon, ClockIcon, PinIcon, ShieldIcon } from "../../app/(public)/articles/components/icons";
 
 export default function FeaturedEvent({ event }: { event: EventItem }) {
   return (

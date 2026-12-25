@@ -23,6 +23,13 @@ export function CalendarIcon({ className = "", ...props }: IconProps) {
   );
 }
 
+export function Arrow({ className = "", ...props }: IconProps) {
+  return (
+    <svg version="1.1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 55.214380536902326 20.01525500925476" width="55.214380536902326" height="20.01525500925476"><metadata></metadata><defs><style>
+      </style></defs><g stroke-linecap="round"><g transform="translate(10 10) rotate(0 17.607190268451163 0.007627504627379267)"><path d="M0 0 C5.87 0, 29.35 0.01, 35.21 0.02 M0 0 C5.87 0, 29.35 0.01, 35.21 0.02" stroke="#1e1e1e" stroke-width="4" fill="none"></path></g><g transform="translate(10 10) rotate(0 17.607190268451163 0.007627504627379267)"><path d="M19.24 7.43 C24.23 5.12, 29.21 2.8, 35.21 0.02 M19.24 7.43 C23.03 5.67, 26.81 3.92, 35.21 0.02" stroke="#1e1e1e" stroke-width="4" fill="none"></path></g><g transform="translate(10 10) rotate(0 17.607190268451163 0.007627504627379267)"><path d="M19.25 -7.41 C24.23 -5.1, 29.21 -2.78, 35.21 0.02 M19.25 -7.41 C23.03 -5.65, 26.81 -3.89, 35.21 0.02" stroke="#1e1e1e" stroke-width="4" fill="none"></path></g></g><mask></mask></svg>
+  );
+}
+
 export function ClockIcon({ className = "", ...props }: IconProps) {
   return (
     <svg

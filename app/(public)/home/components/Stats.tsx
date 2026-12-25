@@ -17,17 +17,15 @@ export default function Stats() {
           {stats.map((s) => (
             <div
               key={s.label}
-              className="rounded-3xl border border-slate-200 bg-white px-6 py-8 text-center"
+              className="rounded-3xl border border-purple-100 bg-purple-200 px-6 py-8 text-center"
             >
               <div className="mb-3 flex justify-center gap-1">
-                <i className="h-1.5 w-1.5 bg-purple-200" />
                 <i className="h-1.5 w-1.5 bg-purple-300" />
+                <i className="h-1.5 w-1.5 bg-purple-400" />
                 <i className="h-1.5 w-1.5 bg-aws" />
               </div>
-              <p className="text-5xl font-extrabold tracking-tight">
-                {s.value}
-              </p>
-              <p className="mt-2 text-slate-500">{s.label}</p>
+              <p className="text-5xl font-extrabold tracking-tight">{s.value}</p>
+              <p className="mt-2 text-slate-600">{s.label}</p>
             </div>
           ))}
         </div>
