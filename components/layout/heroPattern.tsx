@@ -25,26 +25,29 @@ function ShieldOutline({ className = "" }: { className?: string }) {
   );
 }
 
-export default function HeroPattern() {
+export default function HeroPattern({ opacity }: { opacity?: string }) {
   const count = 140;
 
   return (
     <div
       aria-hidden="true"
-      className="pointer-events-none absolute inset-0 h-full min-h-full w-full grid grid-flow-row grid-cols-[repeat(auto-fill,minmax(96px,1fr))] auto-rows-[96px] gap-6 overflow-hidden p-4 opacity-10 md:grid-cols-[repeat(auto-fill,minmax(120px,1fr))] md:auto-rows-[120px]"
+      style={{opacity: opacity}}
+      className="pointer-events-none absolute inset-0 h-full min-h-full w-full grid grid-flow-row grid-cols-[repeat(auto-fill,minmax(96px,1fr))] auto-rows-[96px] gap-6 overflow-hidden p-4 md:grid-cols-[repeat(auto-fill,minmax(120px,1fr))] md:auto-rows-[120px]"
     >
-      {Array.from({ length: count }).map((_, i) => {
-        const tile = TILES[(i * 7 + Math.floor(i / 3)) % TILES.length];
+      {
+        Array.from({ length: count }).map((_, i) => {
+          const tile = TILES[(i * 7 + Math.floor(i / 3)) % TILES.length];
 
-        return (
-          <div
-            key={i}
-            className={`flex h-full w-full items-center justify-center p-2 ${tile.transform}`}
-          >
-            <ShieldOutline className="h-full w-full object-contain" />
-          </div>
-        );
-      })}
-    </div>
+          return (
+            <div
+              key={i}
+              className={`flex h-full w-full items-center justify-center p-2 ${tile.transform}`}
+            >
+              <ShieldOutline className="h-full w-full object-contain" />
+            </div>
+          );
+        })
+      }
+    </div >
   );
 }

@@ -4,7 +4,7 @@ import HeroPattern from "@/components/layout/heroPattern";
 export default function Hero() {
   return (
     <section className="relative flex min-h-[calc(100svh-var(--header-h,4rem))] items-center overflow-hidden bg-linear-to-br from-orange-50/60 via-white to-purple-50/70">
-      <HeroPattern />
+      <HeroPattern opacity={"0.07"}/>
       <div className="relative z-10 mx-auto grid w-full max-w-page items-center gap-12 px-6 py-10 md:grid-cols-2 lg:py-12">
         <div>
           <p className="mb-5 text-xs font-bold uppercase tracking-wider text-brand">
