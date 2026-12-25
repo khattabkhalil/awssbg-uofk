@@ -162,7 +162,7 @@ export const teamSections = [
     ariaLabel: "leadership-heading",
     title: "Leadership",
     heading: "Guiding the community",
-    description: "Shaping AWSSBG&apos;s direction and creating opportunities for students to learn, build, and grow.",
+    description: "Shaping AWSSBG's direction and creating opportunities for students to learn, build, and grow.",
     members: leadership,
   },
   {
@@ -170,15 +170,15 @@ export const teamSections = [
     ariaLabel: "technical-heading",
     title: "Technical team",
     heading: "The builders",
-    description: "The students behind AWSSBG&apos;s technical initiatives, platforms, workshops, and learning experiences.",
+    description: "The students behind AWSSBG's technical initiatives, platforms, workshops, and learning experiences.",
     members: technicalTeam,
   },
   {
     sectionId: "community-team",
     ariaLabel: "community-team-heading",
-    title: "Community &amp; operations",
-    heading: "Connecting &amp; organizing",
-    description: "The people who run events, manage partnerships, and keep AWSSBG&apos;s community active and welcoming.",
+    title: "Community & operations",
+    heading: "Connecting & organizing",
+    description: "The people who run events, manage partnerships, and keep AWSSBG's community active and welcoming.",
     members: communityTeam,
   },
 ];
