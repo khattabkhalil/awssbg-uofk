@@ -102,9 +102,16 @@ function HeroIllustration() {
         </radialGradient>
       </defs>
 
-      <circle cx="240" cy="210" r="190" fill="url(#ah-glow)" />
+      {/* Glow — gentle breathing */}
+      <circle
+        cx="240"
+        cy="210"
+        r="190"
+        fill="url(#ah-glow)"
+        className="animate-article-glow"
+      />
 
-      {/* Connecting lines */}
+      {/* Connecting lines — dashed flow */}
       <g
         stroke="#AD5CFF"
         strokeWidth="1.5"
@@ -112,82 +119,116 @@ function HeroIllustration() {
         opacity="0.45"
         fill="none"
       >
-        <path d="M90 120 Q 150 150 190 200" />
-        <path d="M400 110 Q 360 160 340 190" />
-        <path d="M420 320 Q 360 320 320 300" />
-      </g>
-
-      {/* Back card */}
-      <g transform="rotate(-5 240 220)">
-        <rect x="150" y="100" width="180" height="230" rx="14" fill="#161D26" opacity="0.92" />
-        <rect x="150" y="100" width="180" height="10" rx="5" fill="#AD5CFF" />
-      </g>
-
-      {/* Middle card */}
-      <g transform="rotate(4 240 220)">
-        <rect
-          x="165"
-          y="130"
-          width="180"
-          height="230"
-          rx="14"
-          fill="#FFFFFF"
-          stroke="#E5E7EB"
-          strokeWidth="1.5"
+        <path d="M90 120 Q 150 150 190 200" className="animate-article-dash" />
+        <path
+          d="M400 110 Q 360 160 340 190"
+          className="animate-article-dash"
+          style={{ animationDelay: "600ms" }}
         />
-        <rect x="165" y="130" width="180" height="26" rx="14" fill="#AD5CFF" />
-        <rect x="185" y="180" width="110" height="8" rx="4" fill="#161D26" />
-        <rect x="185" y="200" width="130" height="5" rx="2.5" fill="#94A3B8" />
-        <rect x="185" y="212" width="100" height="5" rx="2.5" fill="#94A3B8" />
-        <circle cx="330" cy="178" r="5" fill="#FF9900" />
+        <path
+          d="M420 320 Q 360 320 320 300"
+          className="animate-article-dash"
+          style={{ animationDelay: "1200ms" }}
+        />
       </g>
 
-      {/* Front card */}
-      <g transform="rotate(-2 240 220)">
-        <rect
-          x="140"
-          y="150"
-          width="200"
-          height="230"
-          rx="16"
-          fill="#FFFFFF"
-          stroke="#E5E7EB"
-          strokeWidth="1.5"
-        />
-        <rect x="140" y="150" width="200" height="26" rx="16" fill="#161D26" />
-        <rect x="156" y="162" width="36" height="4" rx="2" fill="#AD5CFF" />
-
-        <rect x="156" y="196" width="130" height="10" rx="5" fill="#161D26" />
-        <rect x="156" y="214" width="168" height="5" rx="2.5" fill="#94A3B8" />
-        <rect x="156" y="226" width="152" height="5" rx="2.5" fill="#94A3B8" />
-        <rect x="156" y="238" width="120" height="5" rx="2.5" fill="#94A3B8" />
-        <rect x="156" y="256" width="168" height="5" rx="2.5" fill="#E2E8F0" />
-        <rect x="156" y="268" width="140" height="5" rx="2.5" fill="#E2E8F0" />
-
-        {/* Code snippet block */}
-        <rect
-          x="156"
-          y="290"
-          width="168"
-          height="34"
-          rx="6"
-          fill="#F8FAFC"
-          stroke="#E5E7EB"
-        />
-        <rect x="166" y="300" width="52" height="4" rx="2" fill="#AD5CFF" />
-        <rect x="166" y="310" width="88" height="4" rx="2" fill="#94A3B8" />
-        <rect x="166" y="318" width="64" height="4" rx="2" fill="#94A3B8" opacity="0.7" />
-
-        <rect x="156" y="342" width="168" height="20" rx="10" fill="#AD5CFF" opacity="0.12" />
+      {/* Back card — floats most, slight delay */}
+      <g className="animate-article-float" style={{ animationDelay: "0ms" }}>
+        <g transform="rotate(-5 240 220)">
+          <rect x="150" y="100" width="180" height="230" rx="14" fill="#161D26" opacity="0.92" />
+          <rect x="150" y="100" width="180" height="10" rx="5" fill="#AD5CFF" />
+        </g>
       </g>
 
-      {/* Floating nodes */}
-      <circle cx="88" cy="118" r="15" fill="#AD5CFF" opacity="0.18" />
-      <circle cx="88" cy="118" r="9" fill="#AD5CFF" />
-      <circle cx="402" cy="108" r="7" fill="#AD5CFF" opacity="0.75" />
-      <circle cx="420" cy="322" r="17" fill="#FF9900" opacity="0.15" />
-      <circle cx="420" cy="322" r="10" fill="#FF9900" />
-      <circle cx="70" cy="340" r="6" fill="#161D26" opacity="0.8" />
+      {/* Middle card — medium float, offset delay */}
+      <g className="animate-article-float-soft" style={{ animationDelay: "400ms" }}>
+        <g transform="rotate(4 240 220)">
+          <rect
+            x="165"
+            y="130"
+            width="180"
+            height="230"
+            rx="14"
+            fill="#FFFFFF"
+            stroke="#E5E7EB"
+            strokeWidth="1.5"
+          />
+          <rect x="165" y="130" width="180" height="26" rx="14" fill="#AD5CFF" />
+          <rect x="185" y="180" width="110" height="8" rx="4" fill="#161D26" />
+          <rect x="185" y="200" width="130" height="5" rx="2.5" fill="#94A3B8" />
+          <rect x="185" y="212" width="100" height="5" rx="2.5" fill="#94A3B8" />
+          <circle cx="330" cy="178" r="5" fill="#FF9900" />
+        </g>
+      </g>
+
+      {/* Front card — subtle float, latest delay */}
+      <g className="animate-article-float-soft" style={{ animationDelay: "800ms" }}>
+        <g transform="rotate(-2 240 220)">
+          <rect
+            x="140"
+            y="150"
+            width="200"
+            height="230"
+            rx="16"
+            fill="#FFFFFF"
+            stroke="#E5E7EB"
+            strokeWidth="1.5"
+          />
+          <rect x="140" y="150" width="200" height="26" rx="16" fill="#161D26" />
+          <rect x="156" y="162" width="36" height="4" rx="2" fill="#AD5CFF" />
+
+          <rect x="156" y="196" width="130" height="10" rx="5" fill="#161D26" />
+          <rect x="156" y="214" width="168" height="5" rx="2.5" fill="#94A3B8" />
+          <rect x="156" y="226" width="152" height="5" rx="2.5" fill="#94A3B8" />
+          <rect x="156" y="238" width="120" height="5" rx="2.5" fill="#94A3B8" />
+          <rect x="156" y="256" width="168" height="5" rx="2.5" fill="#E2E8F0" />
+          <rect x="156" y="268" width="140" height="5" rx="2.5" fill="#E2E8F0" />
+
+          {/* Code snippet block */}
+          <rect
+            x="156"
+            y="290"
+            width="168"
+            height="34"
+            rx="6"
+            fill="#F8FAFC"
+            stroke="#E5E7EB"
+          />
+          <rect x="166" y="300" width="52" height="4" rx="2" fill="#AD5CFF" />
+          <rect x="166" y="310" width="88" height="4" rx="2" fill="#94A3B8" />
+          <rect x="166" y="318" width="64" height="4" rx="2" fill="#94A3B8" opacity="0.7" />
+
+          <rect x="156" y="342" width="168" height="20" rx="10" fill="#AD5CFF" opacity="0.12" />
+        </g>
+      </g>
+
+      {/* Floating nodes — pulsing, staggered */}
+      <g className="animate-article-node">
+        <circle cx="88" cy="118" r="15" fill="#AD5CFF" opacity="0.18" />
+        <circle cx="88" cy="118" r="9" fill="#AD5CFF" />
+      </g>
+      <circle
+        cx="402"
+        cy="108"
+        r="7"
+        fill="#AD5CFF"
+        opacity="0.75"
+        className="animate-article-node"
+        style={{ animationDelay: "700ms" }}
+      />
+      <g className="animate-article-node" style={{ animationDelay: "1400ms" }}>
+        <circle cx="420" cy="322" r="17" fill="#FF9900" opacity="0.15" />
+        <circle cx="420" cy="322" r="10" fill="#FF9900" />
+      </g>
+      <circle
+        cx="70"
+        cy="340"
+        r="6"
+        fill="#161D26"
+        opacity="0.8"
+        className="animate-article-node"
+        style={{ animationDelay: "2100ms" }}
+      />
     </svg>
   );
 }
