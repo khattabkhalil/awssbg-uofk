@@ -1,6 +1,6 @@
-import EventsHero from "@/components/events/EventsHero";
-import FeaturedEvent from "@/components/events/FeaturedEvent";
-import EventCard from "@/components/events/EventCard";
+import EventsHero from "@/app/(public)/events/components/EventsHero";
+import FeaturedEvent from "@/app/(public)/events/components/FeaturedEvent";
+import EventCard from "@/app/(public)/events/components/EventCard";
 import { featuredEvent, upcomingEvents } from "./data"; // so we can easily wire with the routes(backend)
 
 export default function EventsPage() {

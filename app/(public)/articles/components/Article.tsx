@@ -1,6 +1,6 @@
 import Link from "next/link";
-import type { CoverVariant } from "@/components/events/types";
-import { ClockIcon, PinIcon, Arrow } from "./icons";
+import type { CoverVariant } from "@/app/(public)/events/components/types";
+import { ClockIcon, PinIcon, ArrowRightIcon } from "./icons";
 import { ArticlesItem } from "./types";
 import ArticleStatusBadge from "./ArticleStatusBadge";
 
@@ -71,13 +71,7 @@ export default function ArticleCard({ art }: { art: ArticlesItem }) {
             className="inline-flex items-center gap-1.5 text-sm font-semibold text-slate-900 transition group-hover:text-[#AD5CFF]"
           >
             View Event
-            <span
-              aria-hidden="true"
-              className="transition-transform group-hover:translate-x-1"
-               style={{ scale: '0.5'}}
-            >
-              <Arrow></Arrow>
-            </span>
+            <ArrowRightIcon className="h-4 w-4 shrink-0 transition-transform group-hover:translate-x-1" />
           </Link>
         </div>
       </div>

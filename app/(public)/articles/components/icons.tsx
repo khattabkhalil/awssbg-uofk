@@ -4,6 +4,25 @@ type IconProps = SVGProps<SVGSVGElement>;
 
 const base = "h-4 w-4 shrink-0 text-[#AD5CFF]";
 
+export function ArrowRightIcon({ className }: { className?: string }) {
+  return (
+    <svg
+      viewBox="0 0 16 16"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.75"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+      className={className}
+    >
+      <path d="M3 8h9" />
+      <path d="M8.5 4.5 12 8l-3.5 3.5" />
+    </svg>
+  );
+}
+
+
 export function CalendarIcon({ className = "", ...props }: IconProps) {
   return (
     <svg
