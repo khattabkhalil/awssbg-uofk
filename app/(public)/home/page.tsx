@@ -1,7 +1,17 @@
-export default async function Home() {
+import Hero from "./components/Hero";
+import Stats from "./components/Stats";
+import UpcomingEvents from "./components/UpcomingEvents";
+import WhatWeDo from "./components/WhatWeDo";
+import Community from "./components/Community";
+
+export default function HomePage() {
   return (
     <div>
-      <h1>Home</h1>
+      <Hero />
+      <Stats />
+      <WhatWeDo />
+      <UpcomingEvents />
+      <Community />
     </div>
   );
 }

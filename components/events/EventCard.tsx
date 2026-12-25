@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { CoverIcon, CoverVariant, EventItem } from "./types";
 import EventStatusBadge from "./EventStatusBadge";
-import { ClockIcon, PinIcon } from "./icons";
+import { ClockIcon, PinIcon } from "../../app/(public)/articles/components/icons";
 
 const COVER_GRADIENTS: Record<CoverVariant, string> = {
   navy: "linear-gradient(140deg,#161D26 0%,#243244 100%)",
