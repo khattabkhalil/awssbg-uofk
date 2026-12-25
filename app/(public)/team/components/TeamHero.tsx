@@ -1,15 +1,10 @@
+import HeroPattern from "@/components/layout/heroPattern";
+
 export default function TeamHero() {
   return (
-    <section
-      aria-labelledby="team-hero-heading"
-      className="relative overflow-hidden bg-white py-16 sm:py-20 lg:py-24"
-    >
-      {/* Radial background, later, we may chnage these with images */}
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_80%_30%,rgba(173,92,255,0.10),transparent_38%),radial-gradient(circle_at_12%_88%,rgba(255,153,0,0.05),transparent_34%)]"
-      />
-      {/* Dotted grid overlay */}
+    <section aria-labelledby="team-hero-heading" className="relative flex min-h-[calc(100svh-var(--header-h,4rem))] items-center overflow-hidden bg-linear-to-br from-orange-50/60 via-white to-purple-50/70">
+      <HeroPattern opacity={"0.07"} />
+      <div aria-hidden="true" className="pointer-events-none absolute " />
       <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 bg-[radial-gradient(rgba(22,29,38,0.05)_1px,transparent_1px)] [background-size:26px_26px]"
@@ -23,7 +18,7 @@ export default function TeamHero() {
 
       <div className="relative mx-auto grid max-w-6xl items-center gap-12 px-6 lg:grid-cols-[1.1fr_0.9fr] lg:gap-16">
         <div>
-          <p className="text-xs font-bold uppercase tracking-[0.14em] text-purple-500">
+          <p className="text-xs font-bold uppercase tracking-wider text-purple-500">
             The people behind AWSSBG
           </p>
           <h1

@@ -1,6 +1,6 @@
 // another helper for backend calls
 
-import type { TeamMember } from "@/components/team/types";
+import type { TeamMember } from "./components/types";
 
 export const leadership: TeamMember[] = [
   {
@@ -152,5 +152,33 @@ export const communityTeam: TeamMember[] = [
       { type: "linkedin", href: "#" },
       { type: "email", href: "#" },
     ],
+  },
+];
+
+
+export const teamSections = [
+  {
+    sectionId: "leadership",
+    ariaLabel: "leadership-heading",
+    title: "Leadership",
+    heading: "Guiding the community",
+    description: "Shaping AWSSBG's direction and creating opportunities for students to learn, build, and grow.",
+    members: leadership,
+  },
+  {
+    sectionId: "technical",
+    ariaLabel: "technical-heading",
+    title: "Technical team",
+    heading: "The builders",
+    description: "The students behind AWSSBG's technical initiatives, platforms, workshops, and learning experiences.",
+    members: technicalTeam,
+  },
+  {
+    sectionId: "community-team",
+    ariaLabel: "community-team-heading",
+    title: "Community & operations",
+    heading: "Connecting & organizing",
+    description: "The people who run events, manage partnerships, and keep AWSSBG's community active and welcoming.",
+    members: communityTeam,
   },
 ];

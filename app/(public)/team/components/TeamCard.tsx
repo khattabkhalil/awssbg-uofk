@@ -24,7 +24,7 @@ export default function TeamCard({ member }: { member: TeamMember }) {
   const gradient = PORTRAIT_GRADIENTS[member.portraitVariant];
 
   return (
-    <article className="group relative flex flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white transition duration-200 hover:-translate-y-1 hover:border-purple-500 hover:shadow-[0_14px_34px_rgba(22,29,38,0.09)]">
+    <article className="group relative flex flex-col overflow-hidden rounded-2xl border border-purple-100 bg-purple-50 transition duration-200 hover:-translate-y-1 hover:border-purple-500 hover:shadow-[0_14px_34px_rgba(22,29,38,0.09)]">
       {/* Portrait */}
       <div
         role="img"
