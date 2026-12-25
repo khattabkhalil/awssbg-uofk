@@ -1,10 +1,14 @@
 import { featuredArticle, restArticles } from "./data";
 import FeaturedArticle from "@/app/(public)/articles/components/FeaturedArticle";
 import ArticleCard from "./components/Article";
+import Hero from "./components/Hero";
 
 export default async function Articles() {
   return (
     <div>
+
+      <Hero />
+
       <section
         id="articles-list"
         className="relative py-16 sm:py-20 lg:py-24"
